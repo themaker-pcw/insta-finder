@@ -1,0 +1,14 @@
+{
+  "name": "insta-finder",
+  "owner": {
+    "name": "Another_Self"
+  },
+  "description": "AnotherSelf 유튜브 10회에서 만든 인스타 아웃라이어 에이전트",
+  "plugins": [
+    {
+      "name": "insta-finder",
+      "source": "./",
+      "description": "인스타에서 벤치마크 계정의 평소보다 튄 게시물을 숫자로 찾고, 왜 떴는지 근거를 붙여 보고서로 보여 준다."
+    }
+  ]
+}

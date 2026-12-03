@@ -1,0 +1,9 @@
+{
+  "name": "insta-finder",
+  "description": "인스타에서 벤치마크 계정의 평소보다 튄 게시물(릴스 · 사진 · 캐러셀)을 숫자로 찾고, 왜 떴는지 근거를 붙여 내 계정용 아이디어까지 보고서로 보여 준다. 읽기는 Aside 브라우저, 세기는 함께 든 파이썬 엔진이 한다.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Another_Self"
+  },
+  "keywords": ["instagram", "outlier", "research", "aside"]
+}
